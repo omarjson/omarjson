@@ -2,7 +2,7 @@
 
 # Omar Gargoum
 
-### I build useful software at the edge of AI, developer tools, and desktop apps.
+### I build some useful software using AI.
 
 [![Website](https://img.shields.io/badge/omar.ly-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://omar.ly)
 [![Instagram](https://img.shields.io/badge/@omar.jsonl-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/omar.jsonl)
@@ -16,11 +16,11 @@
 
 ## About
 
-I'm a product-minded developer from **Misurata, Libya**. I like taking an idea from a rough sketch to a working product, then spending the time needed to make the details reliable and pleasant to use.
+I'm a developer from **Misurata, Libya**. I like taking an to a product, then spending the time needed to make the details reliable to use.
 
-My current interests are **local-first AI**, **developer tooling**, **Rust**, and **cross-platform desktop software**. I care about understandable code, practical interfaces, and shipping things that solve a real problem.
+My current interests are **local-first AI**, **developer tooling**, **Rust**, and **cross-platform desktop software**. I care about understandable code, practical interfaces, and shipping things that solve real problems.
 
-> Make it exist first. Make it better later.
+> Make it exist first. Make it better later, ig.
 
 ## What I'm building
 
