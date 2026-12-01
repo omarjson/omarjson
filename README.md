@@ -7,6 +7,7 @@
 [![Website](https://img.shields.io/badge/omar.ly-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://omar.ly)
 [![Instagram](https://img.shields.io/badge/@omar.jsonl-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/omar.jsonl)
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://fiverr.com/omarjson)
+![Profile views](https://komarev.com/ghpvc/?username=omarjson&label=PROFILE+VIEWS&style=flat-square&color=58A6FF)
 
 </div>
 
